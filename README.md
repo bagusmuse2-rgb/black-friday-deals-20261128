@@ -4,8 +4,8 @@
 
 # DealSieve — Black Friday deals, checked today
 
-A Black Friday and Cyber Monday deal finder. 52 deals at Amazon, Walmart,
-Best Buy, LEGO.com and Sephora, each with its store, sale price, usual price,
+A Black Friday and Cyber Monday deal finder. 97 deals at Amazon, Walmart,
+Best Buy, Dell, Samsung, Woot, Costco, LEGO.com and Sephora, each with its store, sale price, usual price,
 discount, a link to the product at the store, when the price was checked and
 where it was read — plus an honest verdict on whether it is really a deal
 (new low, strong, routine or inflated, with the evidence).
@@ -20,7 +20,7 @@ we could not verify was left out.
   with sorting by biggest discount, biggest saving, lowest price, or new lows
   first
 - A page for every deal, with its full facts and a cross-store comparison
-  where the same product is sold at more than one store (7 products compared
+  where the same product is sold at more than one store (11 products compared
   across stores)
 - Works on a desktop and on a phone; no network requests at all — the site is
   static files under `app/` and the deals live in `app/data.js`
@@ -47,7 +47,7 @@ library in `vendor/makefun-frontend.ts`.
 - `app/style.css` — the whole look, one stylesheet, system fonts
 - `app/main.js` — state, search, filters, sorting, hash routing
 - `app/views.js` — HTML for the list, deal and comparison pages
-- `app/data.js` — the 52 checked deals and the 7 cross-store groups
+- `app/data.js` — the 97 checked deals and the 11 cross-store groups
 - `screenshots/` — 4 renders of the site in a browser (list, deal page,
   search working, phone size)
 
